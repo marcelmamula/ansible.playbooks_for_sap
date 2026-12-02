@@ -46,4 +46,5 @@ jobs:
         # Avoid using @main, which can introduce breaking changes unexpectedly.
       - uses: ansible/ansible-lint@v26
         with:
+          args: "--offline"
           requirements_file: ${{ env.REQUIREMENTS_PATH }}
